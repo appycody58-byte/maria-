@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northbridge Systems</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  body {
+    background: #ffffff;
+    color: #111;
+    line-height: 1.6;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 60px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .logo {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+  }
+
+  nav a:hover {
+    color: #000;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 100px 20px;
+    max-width: 900px;
+    margin: auto;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+    font-weight: 300;
+    letter-spacing: -1px;
+  }
+
+  .hero p {
+    margin-top: 20px;
+    color: #666;
+    font-size: 18px;
+  }
+
+  .buttons {
+    margin-top: 35px;
+  }
+
+  .btn {
+    padding: 12px 22px;
+    border-radius: 30px;
+    border: 1px solid #111;
+    background: transparent;
+    cursor: pointer;
+    margin: 0 8px;
+    transition: 0.2s;
+  }
+
+  .btn.primary {
+    background: #111;
+    color: white;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+
+  .features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 80px 60px;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  .card {
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+  }
+
+  .card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    color: #666;
+    font-size: 14px;
+  }
+
+  .cta {
+    text-align: center;
+    padding: 90px 20px;
+    background: #f7f7f7;
+  }
+
+  .cta h2 {
+    font-weight: 300;
+    font-size: 32px;
+  }
+
+  .cta p {
+    margin-top: 10px;
+    color: #666;
+  }
+
+  footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 12px;
+    color: #888;
+    border-top: 1px solid #eee;
+  }
+
+  /* mobile */
+  @media (max-width: 768px) {
+    header {
+      padding: 20px;
+    }
+
+    .features {
+      grid-template-columns: 1fr;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      font-size: 34px;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Northbridge</div>
+  <nav>
+    <a href="#">Solutions</a>
+    <a href="#">Security</a>
+    <a href="#">Pricing</a>
+    <a href="#">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Precision infrastructure for modern systems</h1>
+  <p>Secure, scalable platforms built for teams that don’t enjoy downtime.</p>
+
+  <div class="buttons">
+    <button class="btn primary">Get started</button>
+    <button class="btn">Learn more</button>
+  </div>
+</section>
+
+<section class="features">
+  <div class="card">
+    <h3>Enterprise Security</h3>
+    <p>Locked-down systems with modern encryption layers.</p>
+  </div>
+
+  <div class="card">
+    <h3>Scalable Design</h3>
+    <p>Grows without breaking. Unlike most human plans.</p>
+  </div>
+
+  <div class="card">
+    <h3>Real-time Insights</h3>
+    <p>Monitor systems before they embarrass you in production.</p>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Build systems that don’t collapse under pressure</h2>
+  <p>Infrastructure thinking > random coding chaos</p>
+</section>
+
+<footer>
+  © 2026 Northbridge Systems. All rights reserved.
+</footer>
+
+</body>
+      </html>
